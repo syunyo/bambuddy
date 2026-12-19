@@ -1758,14 +1758,6 @@
             {
                 "code": "reportArgumentType",
                 "range": {
-                    "startColumn": 53,
-                    "endColumn": 75,
-                    "lineCount": 1
-                }
-            },
-            {
-                "code": "reportArgumentType",
-                "range": {
                     "startColumn": 45,
                     "endColumn": 59,
                     "lineCount": 1
@@ -3447,14 +3439,6 @@
             }
         ],
         "./backend/app/services/plate_thumbnail.py": [
-            {
-                "code": "reportAttributeAccessIssue",
-                "range": {
-                    "startColumn": 21,
-                    "endColumn": 26,
-                    "lineCount": 1
-                }
-            },
             {
                 "code": "reportArgumentType",
                 "range": {
